@@ -4,8 +4,6 @@ If the user choose not to leave any tail space (or to leave less than that requi
 
 While the reclamation works on paper (ZFS should be able to extend without problems), in practice, there is a minority of setups where this didn't work. Unfortunately, such cases typically (=always) can't be reproduced locally, and are very hard (=practically impossible) to debug.
 
-See issues [#157](https://github.com/saveriomiroddi/zfs-installer/issues/157) and [#104](https://github.com/saveriomiroddi/zfs-installer/issues/104).
-
 Therefore, it's been chosen to:
 
 - not do anything if the user chooses a tail space greater than the required temporary O/S installation;
@@ -23,3 +21,9 @@ parted -s /path/to/disk_dev unit s resizepart 3 -- 100%
 
 zpool import -l rpool
 ```
+
+## References
+
+- Issues: [#157](https://github.com/saveriomiroddi/zfs-installer/issues/157) and [#104](https://github.com/saveriomiroddi/zfs-installer/issues/104).
+- [Subiquity virtual block devices support feature request](https://bugs.launchpad.net/subiquity/+bug/1811037)
+- There was also a bug with Ubiquity messing with the ZFS devices
