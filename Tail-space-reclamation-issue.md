@@ -26,4 +26,4 @@ zpool import -l rpool
 
 - Issues: [#157](https://github.com/saveriomiroddi/zfs-installer/issues/157) and [#104](https://github.com/saveriomiroddi/zfs-installer/issues/104).
 - [Subiquity virtual block devices support feature request](https://bugs.launchpad.net/subiquity/+bug/1811037)
-- There was also a bug with Ubiquity messing with the ZFS devices
+- There was also a bug (reported on Launchpad) with Ubiquity messing with the ZFS devices
