@@ -1,4 +1,7 @@
 # Home
 
-- [Tail space reclamation issue](https://github.com/saveriomiroddi/zfs-installer/wiki/Tail-space-reclamation-issue)
-- [References archive](References-archive)
+## Root
+
+- [Current-notes](Current-notes)
+- [References-archive](References-archive)
+- [If on multiple disks, repeat for each disk.](Tail-space-reclamation-issue)
